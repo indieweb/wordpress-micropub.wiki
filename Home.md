@@ -1,1 +1,1 @@
-Welcome to the wordpress-micropub wiki!
+Welcome to the Micropub wiki!
