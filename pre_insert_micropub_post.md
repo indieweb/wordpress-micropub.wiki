@@ -1,19 +1,11 @@
 
 Filters the arguments for wp_insert_post before insertion.
 
-This filters arguments before inserting into the Post Table.
-If $args['ID'] is set, this will short circuit insertion to allow for
-custom database insertion.
-
 ## Auto-generated Example
 
 ```php
 /**
  * Filters the arguments for wp_insert_post before insertion.
- * 
- * This filters arguments before inserting into the Post Table.
- * If $args['ID'] is set, this will short circuit insertion to allow for
- * custom database insertion.
  *
  * @param array $args 
  * @return array The filtered value.
@@ -31,9 +23,9 @@ add_filter( 'pre_insert_micropub_post', 'my_pre_insert_micropub_post_callback' )
 
 ## Files
 
-- [includes/class-micropub-endpoint.php:483](https://github.com/indieweb/wordpress-micropub/blob/trunk/includes/class-micropub-endpoint.php#L483)
+- [includes/rest/class-endpoint-controller.php:659](https://github.com/indieweb/wordpress-micropub/blob/trunk/includes/rest/class-endpoint-controller.php#L659)
 ```php
-apply_filters( 'pre_insert_micropub_post', $args )
+\apply_filters( 'pre_insert_micropub_post', $args )
 ```
 
 

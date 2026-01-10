@@ -1,17 +1,11 @@
 
 Filters the taxonomy input for a Micropub post.
 
-Called during the creation of a Micropub post. Defaults to null but allows
-for a Micropub post to set a custom taxonomy.
-
 ## Auto-generated Example
 
 ```php
 /**
  * Filters the taxonomy input for a Micropub post.
- * 
- * Called during the creation of a Micropub post. Defaults to null but allows
- * for a Micropub post to set a custom taxonomy.
  *
  * @param array $tax_input 
  * @param array $input 
@@ -26,14 +20,14 @@ add_filter( 'micropub_tax_input', 'my_micropub_tax_input_callback', 10, 2 );
 
 ## Parameters
 
-- *`array|null`* `$tax_input` Taxonomy terms to set. Default null.
+- *`array|null`* `$tax_input` Taxonomy terms to set.
 - *`array`* `$input` The Micropub request input.
 
 ## Files
 
-- [includes/class-micropub-endpoint.php:525](https://github.com/indieweb/wordpress-micropub/blob/trunk/includes/class-micropub-endpoint.php#L525)
+- [includes/rest/class-endpoint-controller.php:481](https://github.com/indieweb/wordpress-micropub/blob/trunk/includes/rest/class-endpoint-controller.php#L481)
 ```php
-apply_filters( 'micropub_tax_input', null, static::$input )
+\apply_filters( 'micropub_tax_input', null, $this->input )
 ```
 
 

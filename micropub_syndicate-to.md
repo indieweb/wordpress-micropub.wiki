@@ -1,15 +1,11 @@
 
 Filters the list of syndication targets.
 
-Called to generate the list of `syndicate-to` targets to return in response to a query.
-
 ## Auto-generated Example
 
 ```php
 /**
  * Filters the list of syndication targets.
- * 
- * Called to generate the list of `syndicate-to` targets to return in response to a query.
  *
  * @param array $synd_urls 
  * @param int   $user_id 
@@ -31,9 +27,9 @@ add_filter( 'micropub_syndicate-to', 'my_micropub_syndicate-to_callback', 10, 3 
 
 ## Files
 
-- [includes/class-micropub-endpoint.php:315](https://github.com/indieweb/wordpress-micropub/blob/trunk/includes/class-micropub-endpoint.php#L315)
+- [includes/rest/class-endpoint-controller.php:430](https://github.com/indieweb/wordpress-micropub/blob/trunk/includes/rest/class-endpoint-controller.php#L430)
 ```php
-apply_filters( 'micropub_syndicate-to', array(), $user_id, $input )
+\apply_filters( 'micropub_syndicate-to', array(), $user_id, $input )
 ```
 
 

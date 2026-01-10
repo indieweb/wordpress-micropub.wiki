@@ -1,11 +1,11 @@
 
-This filter is documented in includes/class-micropub-endpoint.php
+This filter is documented above.
 
 ## Auto-generated Example
 
 ```php
 /**
- * This filter is documented in includes/class-micropub-endpoint.php.
+ * This filter is documented above.
  *
  * @param string $post_content 
  * @param array  $input 
@@ -25,14 +25,14 @@ add_filter( 'micropub_post_content', 'my_micropub_post_content_callback', 10, 2 
 
 ## Files
 
-- [includes/class-micropub-endpoint.php:540](https://github.com/indieweb/wordpress-micropub/blob/trunk/includes/class-micropub-endpoint.php#L540)
+- [includes/rest/class-endpoint-controller.php:493](https://github.com/indieweb/wordpress-micropub/blob/trunk/includes/rest/class-endpoint-controller.php#L493)
 ```php
-apply_filters( 'micropub_post_content', $post_content, static::$input )
+\apply_filters( 'micropub_post_content', $post_content, $this->input )
 ```
 
-- [includes/class-micropub-endpoint.php:686](https://github.com/indieweb/wordpress-micropub/blob/trunk/includes/class-micropub-endpoint.php#L686)
+- [includes/rest/class-endpoint-controller.php:622](https://github.com/indieweb/wordpress-micropub/blob/trunk/includes/rest/class-endpoint-controller.php#L622)
 ```php
-apply_filters( 'micropub_post_content', $post_content, static::$input )
+\apply_filters( 'micropub_post_content', $post_content, $this->input )
 ```
 
 

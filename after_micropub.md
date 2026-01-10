@@ -1,11 +1,11 @@
 
-This action is documented in includes/class-micropub-endpoint.php
+This action is documented above.
 
 ## Auto-generated Example
 
 ```php
 /**
- * This action is documented in includes/class-micropub-endpoint.php.
+ * This action is documented above.
  *
  * @param array $input 
  * @param array $wp_args 
@@ -18,19 +18,19 @@ add_action( 'after_micropub', 'my_after_micropub_callback', 10, 2 );
 
 ## Parameters
 
-- *`array`* `$input` Associative array, the Micropub request in JSON format.
-- *`array`* `$wp_args` For creates and updates, the arguments passed to wp_insert_post
+- *`array`* `$input` The Micropub request input.
+- *`array`* `$wp_args` The WordPress post arguments.
 
 ## Files
 
-- [includes/class-micropub-endpoint.php:279](https://github.com/indieweb/wordpress-micropub/blob/trunk/includes/class-micropub-endpoint.php#L279)
+- [includes/rest/class-endpoint-controller.php:186](https://github.com/indieweb/wordpress-micropub/blob/trunk/includes/rest/class-endpoint-controller.php#L186)
 ```php
-do_action( 'after_micropub', static::$input, $args )
+\do_action( 'after_micropub', $this->input, $args )
 ```
 
-- [includes/class-micropub-endpoint.php:438](https://github.com/indieweb/wordpress-micropub/blob/trunk/includes/class-micropub-endpoint.php#L438)
+- [includes/rest/class-endpoint-controller.php:261](https://github.com/indieweb/wordpress-micropub/blob/trunk/includes/rest/class-endpoint-controller.php#L261)
 ```php
-do_action( 'after_micropub', static::$input, null )
+\do_action( 'after_micropub', $this->input, null )
 ```
 
 

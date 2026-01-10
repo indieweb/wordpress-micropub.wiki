@@ -1,17 +1,11 @@
 
 Filters the post type for a Micropub post.
 
-Called during the creation of a Micropub post. Defaults to 'post' but allows
-for setting Micropub posts to a custom post type.
-
 ## Auto-generated Example
 
 ```php
 /**
  * Filters the post type for a Micropub post.
- * 
- * Called during the creation of a Micropub post. Defaults to 'post' but allows
- * for setting Micropub posts to a custom post type.
  *
  * @param string $string 
  * @param array  $input 
@@ -31,9 +25,9 @@ add_filter( 'micropub_post_type', 'my_micropub_post_type_callback', 10, 2 );
 
 ## Files
 
-- [includes/class-micropub-endpoint.php:514](https://github.com/indieweb/wordpress-micropub/blob/trunk/includes/class-micropub-endpoint.php#L514)
+- [includes/rest/class-endpoint-controller.php:473](https://github.com/indieweb/wordpress-micropub/blob/trunk/includes/rest/class-endpoint-controller.php#L473)
 ```php
-apply_filters( 'micropub_post_type', 'post', static::$input )
+\apply_filters( 'micropub_post_type', 'post', $this->input )
 ```
 
 

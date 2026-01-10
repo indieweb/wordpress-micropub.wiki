@@ -1,17 +1,11 @@
 
 Filters the suggested title for a Micropub post.
 
-Allows a suggested title to be generated. This can be used either to generate
-the post slug or for individuals who want to use it to set a WordPress title.
-
 ## Auto-generated Example
 
 ```php
 /**
  * Filters the suggested title for a Micropub post.
- * 
- * Allows a suggested title to be generated. This can be used either to generate
- * the post slug or for individuals who want to use it to set a WordPress title.
  *
  * @param string $title 
  * @param array  $properties 
@@ -26,14 +20,14 @@ add_filter( 'micropub_suggest_title', 'my_micropub_suggest_title_callback', 10, 
 
 ## Parameters
 
-- *`string`* `$title` The suggested title. Default empty string.
-- *`array`* `$properties` The MF2 properties from the Micropub request.
+- *`string`* `$title` The suggested title.
+- *`array`* `$properties` The MF2 properties.
 
 ## Files
 
-- [includes/class-micropub-endpoint.php:778](https://github.com/indieweb/wordpress-micropub/blob/trunk/includes/class-micropub-endpoint.php#L778)
+- [includes/rest/class-endpoint-controller.php:752](https://github.com/indieweb/wordpress-micropub/blob/trunk/includes/rest/class-endpoint-controller.php#L752)
 ```php
-apply_filters( 'micropub_suggest_title', '', $props )
+\apply_filters( 'micropub_suggest_title', '', $props )
 ```
 
 

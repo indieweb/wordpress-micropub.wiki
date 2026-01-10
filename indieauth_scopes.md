@@ -20,7 +20,7 @@ add_filter( 'indieauth_scopes', 'my_indieauth_scopes_callback' );
 
 ## Files
 
-- [includes/functions.php:150](https://github.com/indieweb/wordpress-micropub/blob/trunk/includes/functions.php#L150)
+- [includes/functions.php:211](https://github.com/indieweb/wordpress-micropub/blob/trunk/includes/functions.php#L211)
 ```php
 apply_filters( 'indieauth_scopes', null )
 ```

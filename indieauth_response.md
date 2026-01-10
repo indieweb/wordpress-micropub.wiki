@@ -20,7 +20,7 @@ add_filter( 'indieauth_response', 'my_indieauth_response_callback' );
 
 ## Files
 
-- [includes/functions.php:54](https://github.com/indieweb/wordpress-micropub/blob/trunk/includes/functions.php#L54)
+- [includes/functions.php:92](https://github.com/indieweb/wordpress-micropub/blob/trunk/includes/functions.php#L92)
 ```php
 apply_filters( 'indieauth_response', null )
 ```
