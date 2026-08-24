@@ -25,7 +25,7 @@ add_filter( 'micropub_suggest_title', 'my_micropub_suggest_title_callback', 10, 
 
 ## Files
 
-- [includes/rest/class-endpoint-controller.php:770](https://github.com/indieweb/wordpress-micropub/blob/trunk/includes/rest/class-endpoint-controller.php#L770)
+- [includes/rest/class-endpoint-controller.php:778](https://github.com/indieweb/wordpress-micropub/blob/trunk/includes/rest/class-endpoint-controller.php#L778)
 ```php
 \apply_filters( 'micropub_suggest_title', '', $props )
 ```

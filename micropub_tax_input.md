@@ -25,7 +25,7 @@ add_filter( 'micropub_tax_input', 'my_micropub_tax_input_callback', 10, 2 );
 
 ## Files
 
-- [includes/rest/class-endpoint-controller.php:481](https://github.com/indieweb/wordpress-micropub/blob/trunk/includes/rest/class-endpoint-controller.php#L481)
+- [includes/rest/class-endpoint-controller.php:488](https://github.com/indieweb/wordpress-micropub/blob/trunk/includes/rest/class-endpoint-controller.php#L488)
 ```php
 \apply_filters( 'micropub_tax_input', null, $this->input )
 ```
