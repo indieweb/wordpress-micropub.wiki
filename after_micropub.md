@@ -23,12 +23,12 @@ add_action( 'after_micropub', 'my_after_micropub_callback', 10, 2 );
 
 ## Files
 
-- [includes/rest/class-endpoint-controller.php:193](https://github.com/indieweb/wordpress-micropub/blob/trunk/includes/rest/class-endpoint-controller.php#L193)
+- [includes/rest/class-endpoint-controller.php:210](https://github.com/indieweb/wordpress-micropub/blob/trunk/includes/rest/class-endpoint-controller.php#L210)
 ```php
 \do_action( 'after_micropub', $this->input, $args )
 ```
 
-- [includes/rest/class-endpoint-controller.php:268](https://github.com/indieweb/wordpress-micropub/blob/trunk/includes/rest/class-endpoint-controller.php#L268)
+- [includes/rest/class-endpoint-controller.php:285](https://github.com/indieweb/wordpress-micropub/blob/trunk/includes/rest/class-endpoint-controller.php#L285)
 ```php
 \do_action( 'after_micropub', $this->input, null )
 ```

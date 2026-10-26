@@ -23,7 +23,7 @@ add_filter( 'before_micropub', 'my_before_micropub_callback' );
 
 ## Files
 
-- [includes/rest/class-endpoint-controller.php:389](https://github.com/indieweb/wordpress-micropub/blob/trunk/includes/rest/class-endpoint-controller.php#L389)
+- [includes/rest/class-endpoint-controller.php:409](https://github.com/indieweb/wordpress-micropub/blob/trunk/includes/rest/class-endpoint-controller.php#L409)
 ```php
 \apply_filters( 'before_micropub', $this->input )
 ```

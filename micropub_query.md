@@ -25,7 +25,7 @@ add_filter( 'micropub_query', 'my_micropub_query_callback', 10, 2 );
 
 ## Files
 
-- [includes/rest/class-endpoint-controller.php:261](https://github.com/indieweb/wordpress-micropub/blob/trunk/includes/rest/class-endpoint-controller.php#L261)
+- [includes/rest/class-endpoint-controller.php:278](https://github.com/indieweb/wordpress-micropub/blob/trunk/includes/rest/class-endpoint-controller.php#L278)
 ```php
 \apply_filters( 'micropub_query', $resp, $this->input )
 ```

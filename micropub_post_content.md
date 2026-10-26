@@ -25,12 +25,12 @@ add_filter( 'micropub_post_content', 'my_micropub_post_content_callback', 10, 2 
 
 ## Files
 
-- [includes/rest/class-endpoint-controller.php:500](https://github.com/indieweb/wordpress-micropub/blob/trunk/includes/rest/class-endpoint-controller.php#L500)
+- [includes/rest/class-endpoint-controller.php:520](https://github.com/indieweb/wordpress-micropub/blob/trunk/includes/rest/class-endpoint-controller.php#L520)
 ```php
 \apply_filters( 'micropub_post_content', $post_content, $this->input )
 ```
 
-- [includes/rest/class-endpoint-controller.php:635](https://github.com/indieweb/wordpress-micropub/blob/trunk/includes/rest/class-endpoint-controller.php#L635)
+- [includes/rest/class-endpoint-controller.php:659](https://github.com/indieweb/wordpress-micropub/blob/trunk/includes/rest/class-endpoint-controller.php#L659)
 ```php
 \apply_filters( 'micropub_post_content', $post_content, $this->input )
 ```

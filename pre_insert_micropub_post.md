@@ -23,7 +23,7 @@ add_filter( 'pre_insert_micropub_post', 'my_pre_insert_micropub_post_callback' )
 
 ## Files
 
-- [includes/rest/class-endpoint-controller.php:677](https://github.com/indieweb/wordpress-micropub/blob/trunk/includes/rest/class-endpoint-controller.php#L677)
+- [includes/rest/class-endpoint-controller.php:701](https://github.com/indieweb/wordpress-micropub/blob/trunk/includes/rest/class-endpoint-controller.php#L701)
 ```php
 \apply_filters( 'pre_insert_micropub_post', $args )
 ```

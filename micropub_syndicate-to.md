@@ -27,7 +27,7 @@ add_filter( 'micropub_syndicate-to', 'my_micropub_syndicate-to_callback', 10, 3 
 
 ## Files
 
-- [includes/rest/class-endpoint-controller.php:437](https://github.com/indieweb/wordpress-micropub/blob/trunk/includes/rest/class-endpoint-controller.php#L437)
+- [includes/rest/class-endpoint-controller.php:457](https://github.com/indieweb/wordpress-micropub/blob/trunk/includes/rest/class-endpoint-controller.php#L457)
 ```php
 \apply_filters( 'micropub_syndicate-to', array(), $user_id, $input )
 ```

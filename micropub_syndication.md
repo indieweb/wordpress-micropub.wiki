@@ -23,7 +23,7 @@ add_action( 'micropub_syndication', 'my_micropub_syndication_callback', 10, 2 );
 
 ## Files
 
-- [includes/rest/class-endpoint-controller.php:202](https://github.com/indieweb/wordpress-micropub/blob/trunk/includes/rest/class-endpoint-controller.php#L202)
+- [includes/rest/class-endpoint-controller.php:219](https://github.com/indieweb/wordpress-micropub/blob/trunk/includes/rest/class-endpoint-controller.php#L219)
 ```php
 \do_action( 'micropub_syndication', $args['ID'], $synd_requested )
 ```

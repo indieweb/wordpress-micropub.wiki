@@ -25,7 +25,7 @@ add_filter( 'micropub_post_type', 'my_micropub_post_type_callback', 10, 2 );
 
 ## Files
 
-- [includes/rest/class-endpoint-controller.php:480](https://github.com/indieweb/wordpress-micropub/blob/trunk/includes/rest/class-endpoint-controller.php#L480)
+- [includes/rest/class-endpoint-controller.php:500](https://github.com/indieweb/wordpress-micropub/blob/trunk/includes/rest/class-endpoint-controller.php#L500)
 ```php
 \apply_filters( 'micropub_post_type', 'post', $this->input )
 ```
