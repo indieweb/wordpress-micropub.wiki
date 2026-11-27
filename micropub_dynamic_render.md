@@ -25,7 +25,7 @@ add_filter( 'micropub_dynamic_render', 'my_micropub_dynamic_render_callback', 10
 
 ## Files
 
-- [includes/class-render.php:75](https://github.com/indieweb/wordpress-micropub/blob/trunk/includes/class-render.php#L75)
+- [includes/class-render.php:73](https://github.com/indieweb/wordpress-micropub/blob/trunk/includes/class-render.php#L73)
 ```php
 \apply_filters( 'micropub_dynamic_render', $should, $post )
 ```
