@@ -15,6 +15,7 @@
 ## class-render.php
 
 - [`micropub_dynamic_render`](micropub_dynamic_render) Filters whether to dynamically render microformats for a Micropub post.
+- [`micropub_theme_supports_microformats2`](micropub_theme_supports_microformats2) Filters whether the theme provides its own microformats2 markup.
 
 ## functions.php
 
